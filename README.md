@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://techaccuracy.com/wp-content/uploads/2025/03/Tech-Accuracy-04-1.png" alt="Tech Accuracy Logo" width="280"/>
+<img src="https://techaccuracy.com/Logo.png" alt="Tech Accuracy Logo" width="280"/>
 
 # ⚡ Tech Accuracy — Pvt. Ltd.
 ### *Precision. Innovation. Impact.*
